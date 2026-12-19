@@ -45,14 +45,3 @@ IDE: Eclipse
 
 To make programming education enjoyable and motivating while demonstrating the practical implementation of Java full-stack development, database connectivity, authentication, and gamification.
 
-🚀 Installation and Setup
-
-1. Clone the repository.
-2. Import the project into Eclipse IDE.
-3. Configure Apache Tomcat 10.1.
-4. Create the MySQL database `codequest_db` and required tables.
-5. Configure database connectivity and add MySQL Connector/J.
-6. Run the application on Tomcat.
-
-Access the application at `http://localhost:8080/CodeQuest/`.
-
